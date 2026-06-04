@@ -1,24 +1,10 @@
 //
 //  ContentView.swift
-//  ShubhChoghadiya
+//  Replaced — real entry is RootView in ShubhChoghadiyaApp.swift
 //
-//  Created by Bytes-Divyarajsinh on 20/05/26.
+//  You can delete this file from Xcode (right-click → Delete → Move to Trash).
 //
 
 import SwiftUI
 
-struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
-
-#Preview {
-    ContentView()
-}
+// Intentionally empty placeholder so the existing Xcode project reference stays valid.

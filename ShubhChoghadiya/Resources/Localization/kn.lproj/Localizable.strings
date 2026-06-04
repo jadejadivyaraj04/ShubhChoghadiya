@@ -1,0 +1,145 @@
+// Choghadiya names
+"choghadiya.udveg" = "ಉದ್ವೇಗ";
+"choghadiya.chal"  = "ಚಲ";
+"choghadiya.labh"  = "ಲಾಭ";
+"choghadiya.amrit" = "ಅಮೃತ";
+"choghadiya.kaal"  = "ಕಾಲ";
+"choghadiya.shubh" = "ಶುಭ";
+"choghadiya.rog"   = "ರೋಗ";
+
+// Onboarding
+"onboarding.title"            = "ಶುಭ ಚೋಘಡಿಯಾ";
+"onboarding.tagline"          = "ಸರಿಯಾದ ಸಮಯವನ್ನು ತಕ್ಷಣ ತಿಳಿಯಿರಿ.\nಲಾಕ್ ಸ್ಕ್ರೀನ್ ವಿಜೆಟ್ ಮೂಲಕ ಚೋಘಡಿಯಾ.";
+"onboarding.continue"         = "ಮುಂದುವರಿಯಿರಿ";
+"onboarding.location.title"   = "ಸ್ಥಳ ಆನ್ ಮಾಡಿ";
+"onboarding.location.body"    = "ನಿಖರವಾದ ಚೋಘಡಿಯಾಕ್ಕಾಗಿ ಮಾತ್ರ ನಿಮ್ಮ ಸ್ಥಳ ಬಳಸಲಾಗುವುದು.";
+"onboarding.location.allow"   = "ಸ್ಥಳ ಅನುಮತಿ ನೀಡಿ";
+"onboarding.location.skip"    = "ಬಿಡಿ — ಅಹ್ಮದಾಬಾದ್ ಬಳಸಿ";
+
+// Home
+"home.now"            = "ಈಗ";
+"home.next"           = "ಮುಂದೆ";
+"home.full_day"       = "ಪೂರ್ಣ ದಿನ";
+"home.time_left"      = "%dನಿ %02dಸೆ ಉಳಿದಿದೆ";
+"home.denied.title"   = "ಸ್ಥಳ ಆಫ್";
+"home.denied.body"    = "ನಿಖರವಾದ ಚೋಘಡಿಯಾ ನೋಡಲು ನಿಮ್ಮ ನಗರ ಆರಿಸಿ.";
+"home.denied.pick"    = "ನಗರ ಆರಿಸಿ";
+
+// Day list
+"daylist.day"   = "ಹಗಲು";
+"daylist.night" = "ರಾತ್ರಿ";
+"daylist.done"  = "ಮುಗಿಯಿತು";
+
+// Settings
+"settings.title"           = "ಸೆಟ್ಟಿಂಗ್ಸ್";
+"settings.location"        = "ಸ್ಥಳ";
+"settings.city"            = "ನಗರ";
+"settings.lat"             = "ಅಕ್ಷಾಂಶ";
+"settings.lon"             = "ರೇಖಾಂಶ";
+"settings.use_gps"         = "GPS ಬಳಸಿ";
+"settings.pick_city"       = "ನಗರ ಆರಿಸಿ";
+"settings.appearance"      = "ನೋಟ";
+"settings.theme"           = "ಥೀಮ್";
+"settings.theme.system"    = "ಸಿಸ್ಟಮ್";
+"settings.theme.light"     = "ಲೈಟ್";
+"settings.theme.dark"      = "ಡಾರ್ಕ್";
+"settings.language"        = "ಭಾಷೆ";
+"settings.about"           = "ಬಗ್ಗೆ";
+"settings.version"         = "ಆವೃತ್ತಿ";
+"settings.privacy"         = "ಗೌಪ್ಯತಾ ನೀತಿ";
+
+// City picker
+"city.choose"   = "ನಗರ ಆರಿಸಿ";
+"city.search"   = "ನಗರ ಅಥವಾ ರಾಜ್ಯ ಹುಡುಕಿ";
+"city.cancel"   = "ರದ್ದು";
+
+// Language restart
+"settings.language.restart_hint" = "ಹೊಸ ಭಾಷೆ ಅನ್ವಯಿಸಲು ಆಪ್ ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ.";
+"settings.restart.title" = "ಮರುಪ್ರಾರಂಭ ಅಗತ್ಯ";
+"settings.restart.body"  = "ಆಯ್ಕೆಮಾಡಿದ ಭಾಷೆಯಲ್ಲಿ ಆಪ್ ನೋಡಲು ಶುಭ ಚೋಘಡಿಯಾ ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ.";
+"settings.restart.ok"    = "ಸರಿ";
+
+// Activity recommendations
+"activity.header.good"    = "ಶುಭ ಮುಹೂರ್ತ";
+"activity.header.neutral" = "ಸಾಮಾನ್ಯ ಸಮಯ";
+"activity.header.bad"     = "ಅಶುಭ ಸಮಯ";
+"activity.good_for"       = "ಸೂಕ್ತ";
+"activity.avoid"          = "ತಪ್ಪಿಸಿ";
+"activity.bad_note"       = "ಈ ಸಮಯದಲ್ಲಿ ಮಹತ್ವದ ಕೆಲಸ ತಪ್ಪಿಸಿ.";
+"activity.travel"         = "ಪ್ರಯಾಣ";
+"activity.business"       = "ವ್ಯಾಪಾರ";
+"activity.finance"        = "ಹಣಕಾಸು";
+"activity.marriage"       = "ವಿವಾಹ";
+"activity.education"      = "ಶಿಕ್ಷಣ";
+"activity.medicine"       = "ಚಿಕಿತ್ಸೆ";
+"activity.worship"        = "ಪೂಜೆ";
+"activity.government"     = "ಸರ್ಕಾರಿ ಕೆಲಸ";
+"activity.shopping"       = "ಶಾಪಿಂಗ್";
+"activity.social"         = "ಸಾಮಾಜಿಕ";
+"activity.new_work"       = "ಹೊಸ ಕೆಲಸ";
+"activity.contracts"      = "ಒಪ್ಪಂದ";
+"activity.daily"          = "ದೈನಂದಿನ ಕೆಲಸ";
+
+// Share sheet
+"share.footer" = "ಶುಭ ಚೋಘಡಿಯಾ ಆಪ್ ಮೂಲಕ ಶೇರ್ ಮಾಡಲಾಯಿತು 🙏";
+
+// Kaal (inauspicious periods)
+"kaal.title"      = "ಅಶುಭ ಕಾಲ";
+"kaal.rahu_kaal"  = "ರಾಹು ಕಾಲ";
+"kaal.yamagandam" = "ಯಮಗಂಡ";
+"kaal.gulika"     = "ಗುಳಿಕ";
+"kaal.active"     = "ಈಗ ಸಕ್ರಿಯ";
+
+// Panchang
+"panchang.title"             = "ಪಂಚಾಂಗ";
+"panchang.tithi"             = "ತಿಥಿ";
+"panchang.nakshatra"         = "ನಕ್ಷತ್ರ";
+"panchang.ends"              = "ಮುಕ್ತಾಯ";
+"paksha.shukla"              = "ಶುಕ್ಲ ಪಕ್ಷ";
+"paksha.krishna"             = "ಕೃಷ್ಣ ಪಕ್ಷ";
+
+"tithi.pratipada"            = "ಪ್ರತಿಪದ";
+"tithi.dvitiya"              = "ದ್ವಿತೀಯ";
+"tithi.tritiya"              = "ತೃತೀಯ";
+"tithi.chaturthi"            = "ಚತುರ್ಥಿ";
+"tithi.panchami"             = "ಪಂಚಮಿ";
+"tithi.shashthi"             = "ಷಷ್ಠಿ";
+"tithi.saptami"              = "ಸಪ್ತಮಿ";
+"tithi.ashtami"              = "ಅಷ್ಟಮಿ";
+"tithi.navami"               = "ನವಮಿ";
+"tithi.dashami"              = "ದಶಮಿ";
+"tithi.ekadashi"             = "ಏಕಾದಶಿ";
+"tithi.dvadashi"             = "ದ್ವಾದಶಿ";
+"tithi.trayodashi"           = "ತ್ರಯೋದಶಿ";
+"tithi.chaturdashi"          = "ಚತುರ್ದಶಿ";
+"tithi.purnima"              = "ಹುಣ್ಣಿಮೆ";
+"tithi.amavasya"             = "ಅಮಾವಾಸ್ಯೆ";
+
+"nakshatra.ashwini"           = "ಅಶ್ವಿನಿ";
+"nakshatra.bharani"           = "ಭರಣಿ";
+"nakshatra.krittika"          = "ಕೃತ್ತಿಕಾ";
+"nakshatra.rohini"            = "ರೋಹಿಣಿ";
+"nakshatra.mrigashira"        = "ಮೃಗಶಿರ";
+"nakshatra.ardra"             = "ಆರ್ದ್ರ";
+"nakshatra.punarvasu"         = "ಪುನರ್ವಸು";
+"nakshatra.pushya"            = "ಪುಷ್ಯ";
+"nakshatra.ashlesha"          = "ಆಶ್ಲೇಷ";
+"nakshatra.magha"             = "ಮಘ";
+"nakshatra.purva_phalguni"    = "ಪೂರ್ವ ಫಾಲ್ಗುಣಿ";
+"nakshatra.uttara_phalguni"   = "ಉತ್ತರ ಫಾಲ್ಗುಣಿ";
+"nakshatra.hasta"             = "ಹಸ್ತ";
+"nakshatra.chitra"            = "ಚಿತ್ರ";
+"nakshatra.swati"             = "ಸ್ವಾತಿ";
+"nakshatra.vishakha"          = "ವಿಶಾಖ";
+"nakshatra.anuradha"          = "ಅನುರಾಧ";
+"nakshatra.jyeshtha"          = "ಜ್ಯೇಷ್ಠ";
+"nakshatra.moola"             = "ಮೂಲ";
+"nakshatra.purva_ashadha"     = "ಪೂರ್ವಾಷಾಢ";
+"nakshatra.uttara_ashadha"    = "ಉತ್ತರಾಷಾಢ";
+"nakshatra.shravana"          = "ಶ್ರವಣ";
+"nakshatra.dhanishta"         = "ಧನಿಷ್ಠ";
+"nakshatra.shatabhisha"       = "ಶತಭಿಷ";
+"nakshatra.purva_bhadrapada"  = "ಪೂರ್ವಾಭಾದ್ರ";
+"nakshatra.uttara_bhadrapada" = "ಉತ್ತರಾಭಾದ್ರ";
+"nakshatra.revati"            = "ರೇವತಿ";
+

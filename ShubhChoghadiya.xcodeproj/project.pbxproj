@@ -6,14 +6,70 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		76B966B32FBDD9EC00C5D9F9 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 76B966B22FBDD9EC00C5D9F9 /* WidgetKit.framework */; };
+		76B966B52FBDD9EC00C5D9F9 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 76B966B42FBDD9EC00C5D9F9 /* SwiftUI.framework */; };
+		76B966C22FBDD9EE00C5D9F9 /* ChoghadiyaWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 76B966B02FBDD9EC00C5D9F9 /* ChoghadiyaWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		76B966C02FBDD9EE00C5D9F9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 76B965992FBDC3A500C5D9F9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 76B966AF2FBDD9EC00C5D9F9;
+			remoteInfo = ChoghadiyaWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		76B966C72FBDD9EE00C5D9F9 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				76B966C22FBDD9EE00C5D9F9 /* ChoghadiyaWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		76B965A12FBDC3A500C5D9F9 /* ShubhChoghadiya.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShubhChoghadiya.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		76B966B02FBDD9EC00C5D9F9 /* ChoghadiyaWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ChoghadiyaWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		76B966B22FBDD9EC00C5D9F9 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		76B966B42FBDD9EC00C5D9F9 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		76B966C32FBDD9EE00C5D9F9 /* Exceptions for "ChoghadiyaWidget" folder in "ChoghadiyaWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 76B966AF2FBDD9EC00C5D9F9 /* ChoghadiyaWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		76B965A32FBDC3A500C5D9F9 /* ShubhChoghadiya */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ShubhChoghadiya;
+			sourceTree = "<group>";
+		};
+		76B966B62FBDD9EC00C5D9F9 /* ChoghadiyaWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				76B966C32FBDD9EE00C5D9F9 /* Exceptions for "ChoghadiyaWidget" folder in "ChoghadiyaWidgetExtension" target */,
+			);
+			path = ChoghadiyaWidget;
+			sourceTree = "<group>";
+		};
+		76B96AA00000000000000001 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +82,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		76B966AD2FBDD9EC00C5D9F9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76B966B52FBDD9EC00C5D9F9 /* SwiftUI.framework in Frameworks */,
+				76B966B32FBDD9EC00C5D9F9 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,7 +98,10 @@
 			isa = PBXGroup;
 			children = (
 				76B965A32FBDC3A500C5D9F9 /* ShubhChoghadiya */,
+				76B966B62FBDD9EC00C5D9F9 /* ChoghadiyaWidget */,
+				76B966B12FBDD9EC00C5D9F9 /* Frameworks */,
 				76B965A22FBDC3A500C5D9F9 /* Products */,
+				76B9679B2FBDDB2300C5D9F9 /* Recovered References */,
 			);
 			sourceTree = "<group>";
 		};
@@ -41,8 +109,26 @@
 			isa = PBXGroup;
 			children = (
 				76B965A12FBDC3A500C5D9F9 /* ShubhChoghadiya.app */,
+				76B966B02FBDD9EC00C5D9F9 /* ChoghadiyaWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		76B966B12FBDD9EC00C5D9F9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				76B966B22FBDD9EC00C5D9F9 /* WidgetKit.framework */,
+				76B966B42FBDD9EC00C5D9F9 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		76B9679B2FBDDB2300C5D9F9 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				76B96AA00000000000000001 /* Shared */,
+			);
+			name = "Recovered References";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,13 +141,16 @@
 				76B9659D2FBDC3A500C5D9F9 /* Sources */,
 				76B9659E2FBDC3A500C5D9F9 /* Frameworks */,
 				76B9659F2FBDC3A500C5D9F9 /* Resources */,
+				76B966C72FBDD9EE00C5D9F9 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				76B966C12FBDD9EE00C5D9F9 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				76B965A32FBDC3A500C5D9F9 /* ShubhChoghadiya */,
+				76B96AA00000000000000001 /* Shared */,
 			);
 			name = ShubhChoghadiya;
 			packageProductDependencies = (
@@ -69,6 +158,29 @@
 			productName = ShubhChoghadiya;
 			productReference = 76B965A12FBDC3A500C5D9F9 /* ShubhChoghadiya.app */;
 			productType = "com.apple.product-type.application";
+		};
+		76B966AF2FBDD9EC00C5D9F9 /* ChoghadiyaWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 76B966C42FBDD9EE00C5D9F9 /* Build configuration list for PBXNativeTarget "ChoghadiyaWidgetExtension" */;
+			buildPhases = (
+				76B966AC2FBDD9EC00C5D9F9 /* Sources */,
+				76B966AD2FBDD9EC00C5D9F9 /* Frameworks */,
+				76B966AE2FBDD9EC00C5D9F9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				76B966B62FBDD9EC00C5D9F9 /* ChoghadiyaWidget */,
+				76B96AA00000000000000001 /* Shared */,
+			);
+			name = ChoghadiyaWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = ChoghadiyaWidgetExtension;
+			productReference = 76B966B02FBDD9EC00C5D9F9 /* ChoghadiyaWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,6 +195,9 @@
 					76B965A02FBDC3A500C5D9F9 = {
 						CreatedOnToolsVersion = 26.0;
 					};
+					76B966AF2FBDD9EC00C5D9F9 = {
+						CreatedOnToolsVersion = 26.0;
+					};
 				};
 			};
 			buildConfigurationList = 76B9659C2FBDC3A500C5D9F9 /* Build configuration list for PBXProject "ShubhChoghadiya" */;
@@ -91,6 +206,14 @@
 			knownRegions = (
 				en,
 				Base,
+				mr,
+				gu,
+				hi,
+				ta,
+				te,
+				kn,
+				bn,
+				pa,
 			);
 			mainGroup = 76B965982FBDC3A500C5D9F9;
 			minimizedProjectReferenceProxies = 1;
@@ -100,12 +223,20 @@
 			projectRoot = "";
 			targets = (
 				76B965A02FBDC3A500C5D9F9 /* ShubhChoghadiya */,
+				76B966AF2FBDD9EC00C5D9F9 /* ChoghadiyaWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		76B9659F2FBDC3A500C5D9F9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		76B966AE2FBDD9EC00C5D9F9 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +253,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		76B966AC2FBDD9EC00C5D9F9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		76B966C12FBDD9EE00C5D9F9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 76B966AF2FBDD9EC00C5D9F9 /* ChoghadiyaWidgetExtension */;
+			targetProxy = 76B966C02FBDD9EE00C5D9F9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		76B965AA2FBDC3A600C5D9F9 /* Debug */ = {
@@ -244,40 +390,45 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ShubhChoghadiya/ShubhChoghadiya.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				DEVELOPMENT_TEAM = 887QJV5QZ2;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Shubh Choghadiya";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We use your location to calculate accurate sunrise & sunset based Choghadiya.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your data will be used to show you personalized ads.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.app.shubhChoghadiya.ShubhChoghadiya;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.shubhchoghadiyabeta;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -286,40 +437,112 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ShubhChoghadiya/ShubhChoghadiya.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				DEVELOPMENT_TEAM = 887QJV5QZ2;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Shubh Choghadiya";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We use your location to calculate accurate sunrise & sunset based Choghadiya.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your data will be used to show you personalized ads.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.app.shubhChoghadiya.ShubhChoghadiya;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.shubhchoghadiyabeta;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		76B966C52FBDD9EE00C5D9F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ChoghadiyaWidget/ChoghadiyaWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 887QJV5QZ2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ChoghadiyaWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ChoghadiyaWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.shubhchoghadiyabeta.ChoghadiyaWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		76B966C62FBDD9EE00C5D9F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ChoghadiyaWidget/ChoghadiyaWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 887QJV5QZ2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ChoghadiyaWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ChoghadiyaWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.shubhchoghadiyabeta.ChoghadiyaWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -340,6 +563,15 @@
 			buildConfigurations = (
 				76B965AD2FBDC3A600C5D9F9 /* Debug */,
 				76B965AE2FBDC3A600C5D9F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		76B966C42FBDD9EE00C5D9F9 /* Build configuration list for PBXNativeTarget "ChoghadiyaWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				76B966C52FBDD9EE00C5D9F9 /* Debug */,
+				76B966C62FBDD9EE00C5D9F9 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -1,0 +1,91 @@
+// Choghadiya names
+"choghadiya.udveg" = "ਉਦਵੇਗ";
+"choghadiya.chal"  = "ਚਲ";
+"choghadiya.labh"  = "ਲਾਭ";
+"choghadiya.amrit" = "ਅਮ੍ਰਿਤ";
+"choghadiya.kaal"  = "ਕਾਲ";
+"choghadiya.shubh" = "ਸ਼ੁਭ";
+"choghadiya.rog"   = "ਰੋਗ";
+
+// Onboarding
+"onboarding.title"            = "ਸ਼ੁਭ ਚੋਘੜੀਆ";
+"onboarding.tagline"          = "ਸਹੀ ਸਮਾਂ ਤੁਰੰਤ ਦੇਖੋ।\nਲਾਕ ਸਕ੍ਰੀਨ ਤੇ ਚੋਘੜੀਆ ਵਿਜੇਟ।";
+"onboarding.continue"         = "ਅੱਗੇ ਜਾਓ";
+"onboarding.location.title"   = "ਸਥਾਨ ਚਾਲੂ ਕਰੋ";
+"onboarding.location.body"    = "ਸਹੀ ਚੋਘੜੀਆ ਦੇਖਾਉਣ ਲਈ ਹੀ ਤੁਹਾਡੀ ਸਥਿਤੀ ਵਰਤੀ ਜਾਵੇਗੀ।";
+"onboarding.location.allow"   = "ਸਥਾਨ ਦੀ ਆਗਿਆ ਦਿਓ";
+"onboarding.location.skip"    = "ਛੱਡੋ — ਅਹਿਮਦਾਬਾਦ ਵਰਤੋ";
+
+// Home
+"home.now"            = "ਹੁਣ";
+"home.next"           = "ਅਗਲਾ";
+"home.full_day"       = "ਪੂਰਾ ਦਿਨ";
+"home.time_left"      = "%dਮਿ %02dਸੈ ਬਾਕੀ";
+"home.denied.title"   = "ਸਥਾਨ ਬੰਦ ਹੈ";
+"home.denied.body"    = "ਸਹੀ ਚੋਘੜੀਆ ਦੇਖਣ ਲਈ ਸ਼ਹਿਰ ਚੁਣੋ।";
+"home.denied.pick"    = "ਸ਼ਹਿਰ ਚੁਣੋ";
+
+// Day list
+"daylist.day"   = "ਦਿਨ";
+"daylist.night" = "ਰਾਤ";
+"daylist.done"  = "ਹੋ ਗਿਆ";
+
+// Settings
+"settings.title"           = "ਸੈਟਿੰਗਾਂ";
+"settings.location"        = "ਸਥਾਨ";
+"settings.city"            = "ਸ਼ਹਿਰ";
+"settings.lat"             = "ਅਕਸ਼ਾਂਸ਼";
+"settings.lon"             = "ਦੇਸ਼ਾਂਤਰ";
+"settings.use_gps"         = "GPS ਵਰਤੋ";
+"settings.pick_city"       = "ਸ਼ਹਿਰ ਚੁਣੋ";
+"settings.appearance"      = "ਦਿੱਖ";
+"settings.theme"           = "ਥੀਮ";
+"settings.theme.system"    = "ਸਿਸਟਮ";
+"settings.theme.light"     = "ਹਲਕਾ";
+"settings.theme.dark"      = "ਗਹਿਰਾ";
+"settings.language"        = "ਭਾਸ਼ਾ";
+"settings.about"           = "ਐਪ ਬਾਰੇ";
+"settings.version"         = "ਵਰਜ਼ਨ";
+"settings.privacy"         = "ਪ੍ਰਾਈਵੇਸੀ ਨੀਤੀ";
+
+// City picker
+"city.choose"   = "ਸ਼ਹਿਰ ਚੁਣੋ";
+"city.search"   = "ਸ਼ਹਿਰ ਜਾਂ ਰਾਜ ਖੋਜੋ";
+"city.cancel"   = "ਰੱਦ ਕਰੋ";
+
+// Language restart
+"settings.language.restart_hint" = "ਨਵੀਂ ਭਾਸ਼ਾ ਲਾਗੂ ਕਰਨ ਲਈ ਐਪ ਬੰਦ ਕਰਕੇ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।";
+"settings.restart.title" = "ਮੁੜ ਚਾਲੂ ਕਰਨਾ ਜ਼ਰੂਰੀ";
+"settings.restart.body"  = "ਚੁਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਐਪ ਦੇਖਣ ਲਈ ਸ਼ੁਭ ਚੋਘੜੀਆ ਬੰਦ ਕਰਕੇ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।";
+"settings.restart.ok"    = "ਠੀਕ ਹੈ";
+
+// Activity recommendations
+"activity.header.good"    = "ਸ਼ੁਭ ਮੁਹੂਰਤ";
+"activity.header.neutral" = "ਸਾਧਾਰਨ ਸਮਾਂ";
+"activity.header.bad"     = "ਅਸ਼ੁਭ ਸਮਾਂ";
+"activity.good_for"       = "ਉਚਿਤ";
+"activity.avoid"          = "ਬਚੋ";
+"activity.bad_note"       = "ਇਸ ਸਮੇਂ ਮਹੱਤਵਪੂਰਨ ਕੰਮ ਕਰਨ ਤੋਂ ਬਚੋ।";
+"activity.travel"         = "ਯਾਤਰਾ";
+"activity.business"       = "ਵਪਾਰ";
+"activity.finance"        = "ਵਿੱਤ";
+"activity.marriage"       = "ਵਿਆਹ";
+"activity.education"      = "ਵਿੱਦਿਆ";
+"activity.medicine"       = "ਦਵਾਈ";
+"activity.worship"        = "ਪੂਜਾ";
+"activity.government"     = "ਸਰਕਾਰੀ ਕੰਮ";
+"activity.shopping"       = "ਖਰੀਦਦਾਰੀ";
+"activity.social"         = "ਸਮਾਜਿਕ";
+"activity.new_work"       = "ਨਵਾਂ ਕੰਮ";
+"activity.contracts"      = "ਇਕਰਾਰਨਾਮਾ";
+"activity.daily"          = "ਰੋਜ਼ਾਨਾ ਕੰਮ";
+
+// Share sheet
+"share.footer" = "ਸ਼ੁਭ ਚੋਘੜੀਆ ਐਪ ਰਾਹੀਂ ਸਾਂਝਾ ਕੀਤਾ 🙏";
+
+// Kaal (inauspicious periods)
+"kaal.title"      = "ਅਸ਼ੁਭ ਸਮੇਂ";
+"kaal.rahu_kaal"  = "ਰਾਹੂ ਕਾਲ";
+"kaal.yamagandam" = "ਯਮਗੰਡ";
+"kaal.gulika"     = "ਗੁਲਿਕ";
+"kaal.active"     = "ਹੁਣ ਸਕਿਰਿਆ";

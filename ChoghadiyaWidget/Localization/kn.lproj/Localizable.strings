@@ -1,0 +1,91 @@
+// Choghadiya names
+"choghadiya.udveg" = "ಉದ್ವೇಗ";
+"choghadiya.chal"  = "ಚಲ";
+"choghadiya.labh"  = "ಲಾಭ";
+"choghadiya.amrit" = "ಅಮೃತ";
+"choghadiya.kaal"  = "ಕಾಲ";
+"choghadiya.shubh" = "ಶುಭ";
+"choghadiya.rog"   = "ರೋಗ";
+
+// Onboarding
+"onboarding.title"            = "ಶುಭ ಚೋಘಡಿಯಾ";
+"onboarding.tagline"          = "ಸರಿಯಾದ ಸಮಯವನ್ನು ತಕ್ಷಣ ತಿಳಿಯಿರಿ.\nಲಾಕ್ ಸ್ಕ್ರೀನ್ ವಿಜೆಟ್ ಮೂಲಕ ಚೋಘಡಿಯಾ.";
+"onboarding.continue"         = "ಮುಂದುವರಿಯಿರಿ";
+"onboarding.location.title"   = "ಸ್ಥಳ ಆನ್ ಮಾಡಿ";
+"onboarding.location.body"    = "ನಿಖರವಾದ ಚೋಘಡಿಯಾಕ್ಕಾಗಿ ಮಾತ್ರ ನಿಮ್ಮ ಸ್ಥಳ ಬಳಸಲಾಗುವುದು.";
+"onboarding.location.allow"   = "ಸ್ಥಳ ಅನುಮತಿ ನೀಡಿ";
+"onboarding.location.skip"    = "ಬಿಡಿ — ಅಹ್ಮದಾಬಾದ್ ಬಳಸಿ";
+
+// Home
+"home.now"            = "ಈಗ";
+"home.next"           = "ಮುಂದೆ";
+"home.full_day"       = "ಪೂರ್ಣ ದಿನ";
+"home.time_left"      = "%dನಿ %02dಸೆ ಉಳಿದಿದೆ";
+"home.denied.title"   = "ಸ್ಥಳ ಆಫ್";
+"home.denied.body"    = "ನಿಖರವಾದ ಚೋಘಡಿಯಾ ನೋಡಲು ನಿಮ್ಮ ನಗರ ಆರಿಸಿ.";
+"home.denied.pick"    = "ನಗರ ಆರಿಸಿ";
+
+// Day list
+"daylist.day"   = "ಹಗಲು";
+"daylist.night" = "ರಾತ್ರಿ";
+"daylist.done"  = "ಮುಗಿಯಿತು";
+
+// Settings
+"settings.title"           = "ಸೆಟ್ಟಿಂಗ್ಸ್";
+"settings.location"        = "ಸ್ಥಳ";
+"settings.city"            = "ನಗರ";
+"settings.lat"             = "ಅಕ್ಷಾಂಶ";
+"settings.lon"             = "ರೇಖಾಂಶ";
+"settings.use_gps"         = "GPS ಬಳಸಿ";
+"settings.pick_city"       = "ನಗರ ಆರಿಸಿ";
+"settings.appearance"      = "ನೋಟ";
+"settings.theme"           = "ಥೀಮ್";
+"settings.theme.system"    = "ಸಿಸ್ಟಮ್";
+"settings.theme.light"     = "ಲೈಟ್";
+"settings.theme.dark"      = "ಡಾರ್ಕ್";
+"settings.language"        = "ಭಾಷೆ";
+"settings.about"           = "ಬಗ್ಗೆ";
+"settings.version"         = "ಆವೃತ್ತಿ";
+"settings.privacy"         = "ಗೌಪ್ಯತಾ ನೀತಿ";
+
+// City picker
+"city.choose"   = "ನಗರ ಆರಿಸಿ";
+"city.search"   = "ನಗರ ಅಥವಾ ರಾಜ್ಯ ಹುಡುಕಿ";
+"city.cancel"   = "ರದ್ದು";
+
+// Language restart
+"settings.language.restart_hint" = "ಹೊಸ ಭಾಷೆ ಅನ್ವಯಿಸಲು ಆಪ್ ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ.";
+"settings.restart.title" = "ಮರುಪ್ರಾರಂಭ ಅಗತ್ಯ";
+"settings.restart.body"  = "ಆಯ್ಕೆಮಾಡಿದ ಭಾಷೆಯಲ್ಲಿ ಆಪ್ ನೋಡಲು ಶುಭ ಚೋಘಡಿಯಾ ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ.";
+"settings.restart.ok"    = "ಸರಿ";
+
+// Activity recommendations
+"activity.header.good"    = "ಶುಭ ಮುಹೂರ್ತ";
+"activity.header.neutral" = "ಸಾಮಾನ್ಯ ಸಮಯ";
+"activity.header.bad"     = "ಅಶುಭ ಸಮಯ";
+"activity.good_for"       = "ಸೂಕ್ತ";
+"activity.avoid"          = "ತಪ್ಪಿಸಿ";
+"activity.bad_note"       = "ಈ ಸಮಯದಲ್ಲಿ ಮಹತ್ವದ ಕೆಲಸ ತಪ್ಪಿಸಿ.";
+"activity.travel"         = "ಪ್ರಯಾಣ";
+"activity.business"       = "ವ್ಯಾಪಾರ";
+"activity.finance"        = "ಹಣಕಾಸು";
+"activity.marriage"       = "ವಿವಾಹ";
+"activity.education"      = "ಶಿಕ್ಷಣ";
+"activity.medicine"       = "ಚಿಕಿತ್ಸೆ";
+"activity.worship"        = "ಪೂಜೆ";
+"activity.government"     = "ಸರ್ಕಾರಿ ಕೆಲಸ";
+"activity.shopping"       = "ಶಾಪಿಂಗ್";
+"activity.social"         = "ಸಾಮಾಜಿಕ";
+"activity.new_work"       = "ಹೊಸ ಕೆಲಸ";
+"activity.contracts"      = "ಒಪ್ಪಂದ";
+"activity.daily"          = "ದೈನಂದಿನ ಕೆಲಸ";
+
+// Share sheet
+"share.footer" = "ಶುಭ ಚೋಘಡಿಯಾ ಆಪ್ ಮೂಲಕ ಶೇರ್ ಮಾಡಲಾಯಿತು 🙏";
+
+// Kaal (inauspicious periods)
+"kaal.title"      = "ಅಶುಭ ಕಾಲ";
+"kaal.rahu_kaal"  = "ರಾಹು ಕಾಲ";
+"kaal.yamagandam" = "ಯಮಗಂಡ";
+"kaal.gulika"     = "ಗುಳಿಕ";
+"kaal.active"     = "ಈಗ ಸಕ್ರಿಯ";

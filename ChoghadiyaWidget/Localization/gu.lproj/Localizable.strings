@@ -1,0 +1,91 @@
+// Choghadiya names
+"choghadiya.udveg" = "ઉદ્વેગ";
+"choghadiya.chal"  = "ચલ";
+"choghadiya.labh"  = "લાભ";
+"choghadiya.amrit" = "અમૃત";
+"choghadiya.kaal"  = "કાળ";
+"choghadiya.shubh" = "શુભ";
+"choghadiya.rog"   = "રોગ";
+
+// Onboarding
+"onboarding.title"        = "શુભ ચોઘડિયા";
+"onboarding.tagline"      = "સાચો સમય તરત જુઓ.\nલોક સ્ક્રીન પર ચોઘડિયા વિજેટ.";
+"onboarding.continue"     = "આગળ વધો";
+"onboarding.location.title"   = "સ્થાન ચાલુ કરો";
+"onboarding.location.body"    = "સૂર્યોદય અને સૂર્યાસ્ત આધારિત સચોટ ચોઘડિયા માટે જ તમારું સ્થાન વાપરીશું.";
+"onboarding.location.allow"   = "સ્થાનની મંજૂરી આપો";
+"onboarding.location.skip"    = "છોડો — અમદાવાદ વાપરો";
+
+// Home
+"home.now"        = "હમણાં";
+"home.next"       = "આગળ";
+"home.full_day"   = "આખો દિવસ";
+"home.time_left"  = "%dમિ %02dસે બાકી";
+"home.denied.title"   = "સ્થાન બંધ છે";
+"home.denied.body"    = "સચોટ ચોઘડિયા જોવા માટે શહેર પસંદ કરો.";
+"home.denied.pick"    = "શહેર પસંદ કરો";
+
+// Day list
+"daylist.day"   = "દિવસ";
+"daylist.night" = "રાત";
+"daylist.done"  = "થયું";
+
+// Settings
+"settings.title"           = "સેટિંગ્સ";
+"settings.location"        = "સ્થાન";
+"settings.city"            = "શહેર";
+"settings.lat"             = "અક્ષાંશ";
+"settings.lon"             = "રેખાંશ";
+"settings.use_gps"         = "GPS વાપરો";
+"settings.pick_city"       = "શહેર પસંદ કરો";
+"settings.appearance"      = "દેખાવ";
+"settings.theme"           = "થીમ";
+"settings.theme.system"    = "સિસ્ટમ";
+"settings.theme.light"     = "આછી";
+"settings.theme.dark"      = "ઘેરી";
+"settings.language"        = "ભાષા";
+"settings.about"           = "એપ વિશે";
+"settings.version"         = "આવૃત્તિ";
+"settings.privacy"         = "ગોપનીયતા નીતિ";
+
+// City picker
+"city.choose"     = "શહેર પસંદ કરો";
+"city.search"     = "શહેર કે રાજ્ય શોધો";
+"city.cancel"     = "રદ કરો";
+
+// Language restart
+"settings.language.restart_hint" = "નવી ભાષા લાગુ કરવા માટે એપ બંધ કરી ફરી ખોલો.";
+"settings.restart.title" = "પુનઃ ચાલુ કરવું જરૂરી";
+"settings.restart.body"  = "પસંદ કરેલી ભાષામાં એપ જોવા માટે શુભ ચોઘડિયા બંધ કરી ફરી ખોલો.";
+"settings.restart.ok"    = "ઠીક છે";
+
+// Activity recommendations
+"activity.header.good"    = "શુભ મુહૂર્ત";
+"activity.header.neutral" = "સામાન્ય સમય";
+"activity.header.bad"     = "અશુભ સમય";
+"activity.good_for"       = "ઉચિત";
+"activity.avoid"          = "ટાળો";
+"activity.bad_note"       = "આ સમય દરમ્યાન મહત્ત્વના કાર્ય ટાળો.";
+"activity.travel"         = "પ્રવાસ";
+"activity.business"       = "ધંધો";
+"activity.finance"        = "નાણાં";
+"activity.marriage"       = "લગ્ન";
+"activity.education"      = "શિક્ષણ";
+"activity.medicine"       = "ઉપચાર";
+"activity.worship"        = "પૂજા";
+"activity.government"     = "સરકારી કામ";
+"activity.shopping"       = "ખરીદી";
+"activity.social"         = "સામાજિક";
+"activity.new_work"       = "નવો આરંભ";
+"activity.contracts"      = "કરાર";
+"activity.daily"          = "નિત્યક્રમ";
+
+// Share sheet
+"share.footer" = "શુભ ચોઘડિયા એપ દ્વારા શેર કર્યું 🙏";
+
+// Kaal (inauspicious periods)
+"kaal.title"      = "અશુભ સમય";
+"kaal.rahu_kaal"  = "રાહુ કાળ";
+"kaal.yamagandam" = "યમગંડ";
+"kaal.gulika"     = "ગુળિક";
+"kaal.active"     = "હવે સક્રિય";

@@ -1,0 +1,144 @@
+// Choghadiya names
+"choghadiya.udveg" = "Udveg";
+"choghadiya.chal"  = "Chal";
+"choghadiya.labh"  = "Labh";
+"choghadiya.amrit" = "Amrit";
+"choghadiya.kaal"  = "Kaal";
+"choghadiya.shubh" = "Shubh";
+"choghadiya.rog"   = "Rog";
+
+// Onboarding
+"onboarding.title"        = "Shubh Choghadiya";
+"onboarding.tagline"      = "Check the right time, instantly.\nLock screen widgets for Choghadiya.";
+"onboarding.continue"     = "Continue";
+"onboarding.location.title"   = "Enable Location";
+"onboarding.location.body"    = "We use your location only to compute accurate sunrise & sunset based Choghadiya.";
+"onboarding.location.allow"   = "Allow Location";
+"onboarding.location.skip"    = "Skip — use Ahmedabad";
+
+// Home
+"home.now"        = "Now";
+"home.next"       = "Next";
+"home.full_day"   = "Full day";
+"home.time_left"  = "%dm %02ds left";
+"home.denied.title"   = "Location off";
+"home.denied.body"    = "Pick your city manually to see accurate Choghadiya.";
+"home.denied.pick"    = "Pick City";
+
+// Day list
+"daylist.day"   = "Day";
+"daylist.night" = "Night";
+"daylist.done"  = "Done";
+
+// Settings
+"settings.title"           = "Settings";
+"settings.location"        = "Location";
+"settings.city"            = "City";
+"settings.lat"             = "Lat";
+"settings.lon"             = "Lon";
+"settings.use_gps"         = "Use GPS";
+"settings.pick_city"       = "Pick city manually";
+"settings.appearance"      = "Appearance";
+"settings.theme"           = "Theme";
+"settings.theme.system"    = "System";
+"settings.theme.light"     = "Light";
+"settings.theme.dark"      = "Dark";
+"settings.language"        = "Language";
+"settings.about"           = "About";
+"settings.version"         = "Version";
+"settings.privacy"         = "Privacy Policy";
+
+// City picker
+"city.choose"     = "Choose City";
+"city.search"     = "Search city or state";
+"city.cancel"     = "Cancel";
+
+// Language restart
+"settings.language.restart_hint" = "Force-close and reopen the app to apply the new language.";
+"settings.restart.title" = "Restart required";
+"settings.restart.body"  = "Force-close and reopen Shubh Choghadiya to see the app in your selected language.";
+"settings.restart.ok"    = "OK";
+
+// Activity recommendations
+"activity.header.good"    = "Auspicious Time";
+"activity.header.neutral" = "Neutral Time";
+"activity.header.bad"     = "Inauspicious Time";
+"activity.good_for"       = "Good For";
+"activity.avoid"          = "Avoid";
+"activity.bad_note"       = "Avoid important work during this period.";
+"activity.travel"         = "Travel";
+"activity.business"       = "Business";
+"activity.finance"        = "Finance";
+"activity.marriage"       = "Marriage";
+"activity.education"      = "Education";
+"activity.medicine"       = "Medicine";
+"activity.worship"        = "Worship";
+"activity.government"     = "Gov. Work";
+"activity.shopping"       = "Shopping";
+"activity.social"         = "Social";
+"activity.new_work"       = "New Work";
+"activity.contracts"      = "Contracts";
+"activity.daily"          = "Daily Tasks";
+
+// Share sheet
+"share.footer" = "Shared via Shubh Choghadiya 🙏";
+
+// Kaal (inauspicious periods)
+"kaal.title"      = "Inauspicious Periods";
+"kaal.rahu_kaal"  = "Rahu Kaal";
+"kaal.yamagandam" = "Yamagandam";
+"kaal.gulika"     = "Gulika";
+"kaal.active"     = "Active Now";
+
+// Panchang
+"panchang.title"             = "Panchang";
+"panchang.tithi"             = "Tithi";
+"panchang.nakshatra"         = "Nakshatra";
+"panchang.ends"              = "Ends";
+"paksha.shukla"              = "Shukla Paksha";
+"paksha.krishna"             = "Krishna Paksha";
+
+"tithi.pratipada"            = "Pratipada";
+"tithi.dvitiya"              = "Dvitiya";
+"tithi.tritiya"              = "Tritiya";
+"tithi.chaturthi"            = "Chaturthi";
+"tithi.panchami"             = "Panchami";
+"tithi.shashthi"             = "Shashthi";
+"tithi.saptami"              = "Saptami";
+"tithi.ashtami"              = "Ashtami";
+"tithi.navami"               = "Navami";
+"tithi.dashami"              = "Dashami";
+"tithi.ekadashi"             = "Ekadashi";
+"tithi.dvadashi"             = "Dvadashi";
+"tithi.trayodashi"           = "Trayodashi";
+"tithi.chaturdashi"          = "Chaturdashi";
+"tithi.purnima"              = "Purnima";
+"tithi.amavasya"             = "Amavasya";
+
+"nakshatra.ashwini"           = "Ashwini";
+"nakshatra.bharani"           = "Bharani";
+"nakshatra.krittika"          = "Krittika";
+"nakshatra.rohini"            = "Rohini";
+"nakshatra.mrigashira"        = "Mrigashira";
+"nakshatra.ardra"             = "Ardra";
+"nakshatra.punarvasu"         = "Punarvasu";
+"nakshatra.pushya"            = "Pushya";
+"nakshatra.ashlesha"          = "Ashlesha";
+"nakshatra.magha"             = "Magha";
+"nakshatra.purva_phalguni"    = "Purva Phalguni";
+"nakshatra.uttara_phalguni"   = "Uttara Phalguni";
+"nakshatra.hasta"             = "Hasta";
+"nakshatra.chitra"            = "Chitra";
+"nakshatra.swati"             = "Swati";
+"nakshatra.vishakha"          = "Vishakha";
+"nakshatra.anuradha"          = "Anuradha";
+"nakshatra.jyeshtha"          = "Jyeshtha";
+"nakshatra.moola"             = "Moola";
+"nakshatra.purva_ashadha"     = "Purva Ashadha";
+"nakshatra.uttara_ashadha"    = "Uttara Ashadha";
+"nakshatra.shravana"          = "Shravana";
+"nakshatra.dhanishta"         = "Dhanishta";
+"nakshatra.shatabhisha"       = "Shatabhisha";
+"nakshatra.purva_bhadrapada"  = "Purva Bhadrapada";
+"nakshatra.uttara_bhadrapada" = "Uttara Bhadrapada";
+"nakshatra.revati"            = "Revati";

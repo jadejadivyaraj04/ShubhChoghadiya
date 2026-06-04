@@ -1,0 +1,91 @@
+// Choghadiya names
+"choghadiya.udveg" = "উদ্বেগ";
+"choghadiya.chal"  = "চল";
+"choghadiya.labh"  = "লাভ";
+"choghadiya.amrit" = "অমৃত";
+"choghadiya.kaal"  = "কাল";
+"choghadiya.shubh" = "শুভ";
+"choghadiya.rog"   = "রোগ";
+
+// Onboarding
+"onboarding.title"            = "শুভ চোঘড়িয়া";
+"onboarding.tagline"          = "সঠিক সময় তুরন্ত দেখুন।\nলক স্ক্রিনে চোঘড়িয়া উইজেট।";
+"onboarding.continue"         = "এগিয়ে যান";
+"onboarding.location.title"   = "অবস্থান চালু করুন";
+"onboarding.location.body"    = "সঠিক চোঘড়িয়া দেখাতে শুধু আপনার অবস্থান ব্যবহার করা হবে।";
+"onboarding.location.allow"   = "অবস্থান অনুমতি দিন";
+"onboarding.location.skip"    = "এড়িয়ে যান — আহমেদাবাদ ব্যবহার করুন";
+
+// Home
+"home.now"            = "এখন";
+"home.next"           = "পরবর্তী";
+"home.full_day"       = "পুরো দিন";
+"home.time_left"      = "%dমি %02dসে বাকি";
+"home.denied.title"   = "অবস্থান বন্ধ";
+"home.denied.body"    = "সঠিক চোঘড়িয়া দেখতে আপনার শহর বেছে নিন।";
+"home.denied.pick"    = "শহর বেছে নিন";
+
+// Day list
+"daylist.day"   = "দিন";
+"daylist.night" = "রাত";
+"daylist.done"  = "হয়ে গেছে";
+
+// Settings
+"settings.title"           = "সেটিংস";
+"settings.location"        = "অবস্থান";
+"settings.city"            = "শহর";
+"settings.lat"             = "অক্ষাংশ";
+"settings.lon"             = "দ্রাঘিমাংশ";
+"settings.use_gps"         = "GPS ব্যবহার করুন";
+"settings.pick_city"       = "শহর বেছে নিন";
+"settings.appearance"      = "রূপ";
+"settings.theme"           = "থিম";
+"settings.theme.system"    = "সিস্টেম";
+"settings.theme.light"     = "হালকা";
+"settings.theme.dark"      = "গাঢ়";
+"settings.language"        = "ভাষা";
+"settings.about"           = "অ্যাপ সম্পর্কে";
+"settings.version"         = "সংস্করণ";
+"settings.privacy"         = "গোপনীয়তা নীতি";
+
+// City picker
+"city.choose"   = "শহর বেছে নিন";
+"city.search"   = "শহর বা রাজ্য খুঁজুন";
+"city.cancel"   = "বাতিল";
+
+// Language restart
+"settings.language.restart_hint" = "নতুন ভাষা প্রয়োগ করতে অ্যাপ বন্ধ করে আবার খুলুন।";
+"settings.restart.title" = "পুনরায় চালু করা দরকার";
+"settings.restart.body"  = "নির্বাচিত ভাষায় অ্যাপ দেখতে শুভ চোঘড়িয়া বন্ধ করে আবার খুলুন।";
+"settings.restart.ok"    = "ঠিক আছে";
+
+// Activity recommendations
+"activity.header.good"    = "শুভ মুহূর্ত";
+"activity.header.neutral" = "সাধারণ সময়";
+"activity.header.bad"     = "অশুভ সময়";
+"activity.good_for"       = "উপযুক্ত";
+"activity.avoid"          = "এড়িয়ে চলুন";
+"activity.bad_note"       = "এই সময়ে গুরুত্বপূর্ণ কাজ এড়িয়ে চলুন।";
+"activity.travel"         = "ভ্রমণ";
+"activity.business"       = "ব্যবসা";
+"activity.finance"        = "অর্থ";
+"activity.marriage"       = "বিবাহ";
+"activity.education"      = "শিক্ষা";
+"activity.medicine"       = "চিকিৎসা";
+"activity.worship"        = "পূজা";
+"activity.government"     = "সরকারি কাজ";
+"activity.shopping"       = "কেনাকাটা";
+"activity.social"         = "সামাজিক";
+"activity.new_work"       = "নতুন কাজ";
+"activity.contracts"      = "চুক্তি";
+"activity.daily"          = "দৈনন্দিন কাজ";
+
+// Share sheet
+"share.footer" = "শুভ চোঘড়িয়া অ্যাপের মাধ্যমে শেয়ার করা হয়েছে 🙏";
+
+// Kaal (inauspicious periods)
+"kaal.title"      = "অশুভ সময়সমূহ";
+"kaal.rahu_kaal"  = "রাহু কাল";
+"kaal.yamagandam" = "যমগণ্ড";
+"kaal.gulika"     = "গুলিক";
+"kaal.active"     = "এখন সক্রিয়";

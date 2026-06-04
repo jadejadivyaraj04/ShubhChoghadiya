@@ -1,0 +1,145 @@
+// Choghadiya names
+"choghadiya.udveg" = "உத்வேகம்";
+"choghadiya.chal"  = "சல்";
+"choghadiya.labh"  = "லாபம்";
+"choghadiya.amrit" = "அமிர்தம்";
+"choghadiya.kaal"  = "காலம்";
+"choghadiya.shubh" = "சுபம்";
+"choghadiya.rog"   = "ரோகம்";
+
+// Onboarding
+"onboarding.title"            = "சுப சோகடியா";
+"onboarding.tagline"          = "சரியான நேரத்தை உடனே தெரிந்துகொள்.\nலாக் ஸ்கிரீனில் சோகடியா விட்ஜெட்.";
+"onboarding.continue"         = "தொடரவும்";
+"onboarding.location.title"   = "இருப்பிடம் இயக்கவும்";
+"onboarding.location.body"    = "சரியான சோகடியா கணக்கிட மட்டுமே உங்கள் இருப்பிடம் பயன்படுத்தப்படும்.";
+"onboarding.location.allow"   = "இருப்பிட அனுமதி";
+"onboarding.location.skip"    = "தவிர்க்கவும் — அகமதாபாத் பயன்படுத்து";
+
+// Home
+"home.now"            = "இப்போது";
+"home.next"           = "அடுத்து";
+"home.full_day"       = "முழு நாள்";
+"home.time_left"      = "%dநி %02dவி மீதி";
+"home.denied.title"   = "இருப்பிடம் இல்லை";
+"home.denied.body"    = "சரியான சோகடியா காண நகரத்தை தேர்வு செய்யவும்.";
+"home.denied.pick"    = "நகரம் தேர்வு செய்";
+
+// Day list
+"daylist.day"   = "பகல்";
+"daylist.night" = "இரவு";
+"daylist.done"  = "முடிந்தது";
+
+// Settings
+"settings.title"           = "அமைப்புகள்";
+"settings.location"        = "இருப்பிடம்";
+"settings.city"            = "நகரம்";
+"settings.lat"             = "அட்சரேகை";
+"settings.lon"             = "தீர்க்கரேகை";
+"settings.use_gps"         = "GPS பயன்படுத்து";
+"settings.pick_city"       = "நகரம் தேர்வு செய்";
+"settings.appearance"      = "தோற்றம்";
+"settings.theme"           = "தீம்";
+"settings.theme.system"    = "சிஸ்டம்";
+"settings.theme.light"     = "வெளிர்";
+"settings.theme.dark"      = "இருள்";
+"settings.language"        = "மொழி";
+"settings.about"           = "பற்றி";
+"settings.version"         = "பதிப்பு";
+"settings.privacy"         = "தனியுரிமைக் கொள்கை";
+
+// City picker
+"city.choose"   = "நகரம் தேர்வு செய்க";
+"city.search"   = "நகரம் அல்லது மாநிலம் தேடுக";
+"city.cancel"   = "ரத்து";
+
+// Language restart
+"settings.language.restart_hint" = "புதிய மொழி பயன்படுத்த ஆப்பை மூடி மீண்டும் திறக்கவும்.";
+"settings.restart.title" = "மறுதொடக்கம் தேவை";
+"settings.restart.body"  = "தேர்ந்தெடுத்த மொழியில் ஆப்பை பார்க்க சுப சோகடியாவை மூடி மீண்டும் திறக்கவும்.";
+"settings.restart.ok"    = "சரி";
+
+// Activity recommendations
+"activity.header.good"    = "சுப முகூர்த்தம்";
+"activity.header.neutral" = "சாதாரண நேரம்";
+"activity.header.bad"     = "அசுப நேரம்";
+"activity.good_for"       = "ஏற்றது";
+"activity.avoid"          = "தவிர்க்கவும்";
+"activity.bad_note"       = "இந்த நேரத்தில் முக்கியமான பணிகளை தவிர்க்கவும்.";
+"activity.travel"         = "பயணம்";
+"activity.business"       = "வணிகம்";
+"activity.finance"        = "நிதி";
+"activity.marriage"       = "திருமணம்";
+"activity.education"      = "கல்வி";
+"activity.medicine"       = "மருத்துவம்";
+"activity.worship"        = "வழிபாடு";
+"activity.government"     = "அரசு வேலை";
+"activity.shopping"       = "கடை";
+"activity.social"         = "சமூக";
+"activity.new_work"       = "புது வேலை";
+"activity.contracts"      = "ஒப்பந்தம்";
+"activity.daily"          = "தினசரி பணிகள்";
+
+// Share sheet
+"share.footer" = "சுப சோகடியா மூலம் பகிரப்பட்டது 🙏";
+
+// Kaal (inauspicious periods)
+"kaal.title"      = "அசுப நேரங்கள்";
+"kaal.rahu_kaal"  = "ராகு காலம்";
+"kaal.yamagandam" = "யமகண்டம்";
+"kaal.gulika"     = "குளிகை";
+"kaal.active"     = "இப்போது செயலில்";
+
+// Panchang
+"panchang.title"             = "பஞ்சாங்கம்";
+"panchang.tithi"             = "திதி";
+"panchang.nakshatra"         = "நட்சத்திரம்";
+"panchang.ends"              = "முடிவு";
+"paksha.shukla"              = "சுக்ல பக்ஷம்";
+"paksha.krishna"             = "கிருஷ்ண பக்ஷம்";
+
+"tithi.pratipada"            = "பிரதமை";
+"tithi.dvitiya"              = "துவிதியை";
+"tithi.tritiya"              = "திருதியை";
+"tithi.chaturthi"            = "சதுர்த்தி";
+"tithi.panchami"             = "பஞ்சமி";
+"tithi.shashthi"             = "சஷ்டி";
+"tithi.saptami"              = "சப்தமி";
+"tithi.ashtami"              = "அஷ்டமி";
+"tithi.navami"               = "நவமி";
+"tithi.dashami"              = "தசமி";
+"tithi.ekadashi"             = "ஏகாதசி";
+"tithi.dvadashi"             = "துவாதசி";
+"tithi.trayodashi"           = "திரயோதசி";
+"tithi.chaturdashi"          = "சதுர்தசி";
+"tithi.purnima"              = "பவுர்ணமி";
+"tithi.amavasya"             = "அமாவாசை";
+
+"nakshatra.ashwini"           = "அசுவினி";
+"nakshatra.bharani"           = "பரணி";
+"nakshatra.krittika"          = "கார்த்திகை";
+"nakshatra.rohini"            = "ரோகிணி";
+"nakshatra.mrigashira"        = "மிருகசீரிடம்";
+"nakshatra.ardra"             = "திருவாதிரை";
+"nakshatra.punarvasu"         = "புனர்பூசம்";
+"nakshatra.pushya"            = "பூசம்";
+"nakshatra.ashlesha"          = "ஆயில்யம்";
+"nakshatra.magha"             = "மகம்";
+"nakshatra.purva_phalguni"    = "பூரம்";
+"nakshatra.uttara_phalguni"   = "உத்திரம்";
+"nakshatra.hasta"             = "ஹஸ்தம்";
+"nakshatra.chitra"            = "சித்திரை";
+"nakshatra.swati"             = "சுவாதி";
+"nakshatra.vishakha"          = "விசாகம்";
+"nakshatra.anuradha"          = "அனுஷம்";
+"nakshatra.jyeshtha"          = "கேட்டை";
+"nakshatra.moola"             = "மூலம்";
+"nakshatra.purva_ashadha"     = "பூராடம்";
+"nakshatra.uttara_ashadha"    = "உத்திராடம்";
+"nakshatra.shravana"          = "திருவோணம்";
+"nakshatra.dhanishta"         = "அவிட்டம்";
+"nakshatra.shatabhisha"       = "சதயம்";
+"nakshatra.purva_bhadrapada"  = "பூரட்டாதி";
+"nakshatra.uttara_bhadrapada" = "உத்திரட்டாதி";
+"nakshatra.revati"            = "ரேவதி";
+

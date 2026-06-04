@@ -1,0 +1,91 @@
+// Choghadiya names
+"choghadiya.udveg" = "उद्वेग";
+"choghadiya.chal"  = "चल";
+"choghadiya.labh"  = "लाभ";
+"choghadiya.amrit" = "अमृत";
+"choghadiya.kaal"  = "काल";
+"choghadiya.shubh" = "शुभ";
+"choghadiya.rog"   = "रोग";
+
+// Onboarding
+"onboarding.title"        = "शुभ चौघड़िया";
+"onboarding.tagline"      = "सही समय तुरंत देखें।\nलॉक स्क्रीन पर चौघड़िया विजेट।";
+"onboarding.continue"     = "आगे बढ़ें";
+"onboarding.location.title"   = "स्थान चालू करें";
+"onboarding.location.body"    = "सूर्योदय और सूर्यास्त के अनुसार सटीक चौघड़िया दिखाने के लिए ही आपकी लोकेशन का उपयोग होगा।";
+"onboarding.location.allow"   = "स्थान की अनुमति दें";
+"onboarding.location.skip"    = "छोड़ें — अहमदाबाद उपयोग करें";
+
+// Home
+"home.now"        = "अभी";
+"home.next"       = "अगला";
+"home.full_day"   = "पूरा दिन";
+"home.time_left"  = "%dमि %02dसे बाकी";
+"home.denied.title"   = "स्थान बंद है";
+"home.denied.body"    = "सटीक चौघड़िया देखने के लिए शहर चुनें।";
+"home.denied.pick"    = "शहर चुनें";
+
+// Day list
+"daylist.day"   = "दिन";
+"daylist.night" = "रात";
+"daylist.done"  = "हो गया";
+
+// Settings
+"settings.title"           = "सेटिंग्स";
+"settings.location"        = "स्थान";
+"settings.city"            = "शहर";
+"settings.lat"             = "अक्षांश";
+"settings.lon"             = "देशांतर";
+"settings.use_gps"         = "GPS से लें";
+"settings.pick_city"       = "शहर चुनें";
+"settings.appearance"      = "रूप";
+"settings.theme"           = "थीम";
+"settings.theme.system"    = "सिस्टम";
+"settings.theme.light"     = "हल्की";
+"settings.theme.dark"      = "गहरी";
+"settings.language"        = "भाषा";
+"settings.about"           = "ऐप के बारे में";
+"settings.version"         = "संस्करण";
+"settings.privacy"         = "गोपनीयता नीति";
+
+// City picker
+"city.choose"     = "शहर चुनें";
+"city.search"     = "शहर या राज्य खोजें";
+"city.cancel"     = "रद्द करें";
+
+// Language restart
+"settings.language.restart_hint" = "नई भाषा लागू करने के लिए ऐप को बंद करके फिर से खोलें।";
+"settings.restart.title" = "पुनः प्रारंभ आवश्यक";
+"settings.restart.body"  = "चयनित भाषा में ऐप देखने के लिए शुभ चौघड़िया को बंद करके फिर से खोलें।";
+"settings.restart.ok"    = "ठीक है";
+
+// Activity recommendations
+"activity.header.good"    = "शुभ मुहूर्त";
+"activity.header.neutral" = "सामान्य समय";
+"activity.header.bad"     = "अशुभ समय";
+"activity.good_for"       = "उपयुक्त";
+"activity.avoid"          = "बचें";
+"activity.bad_note"       = "इस अवधि में महत्वपूर्ण कार्य करने से बचें।";
+"activity.travel"         = "यात्रा";
+"activity.business"       = "व्यापार";
+"activity.finance"        = "वित्त";
+"activity.marriage"       = "विवाह";
+"activity.education"      = "शिक्षा";
+"activity.medicine"       = "चिकित्सा";
+"activity.worship"        = "पूजा";
+"activity.government"     = "सरकारी काम";
+"activity.shopping"       = "खरीदारी";
+"activity.social"         = "सामाजिक";
+"activity.new_work"       = "नया कार्य";
+"activity.contracts"      = "अनुबंध";
+"activity.daily"          = "दैनिक कार्य";
+
+// Share sheet
+"share.footer" = "शुभ चौघड़िया ऐप के द्वारा साझा किया 🙏";
+
+// Kaal (inauspicious periods)
+"kaal.title"      = "अशुभ काल";
+"kaal.rahu_kaal"  = "राहु काल";
+"kaal.yamagandam" = "यमगण्ड";
+"kaal.gulika"     = "गुलिक";
+"kaal.active"     = "अभी सक्रिय";

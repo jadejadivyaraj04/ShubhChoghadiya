@@ -1,0 +1,145 @@
+// Choghadiya names
+"choghadiya.udveg" = "उद्वेग";
+"choghadiya.chal"  = "चल";
+"choghadiya.labh"  = "लाभ";
+"choghadiya.amrit" = "अमृत";
+"choghadiya.kaal"  = "काळ";
+"choghadiya.shubh" = "शुभ";
+"choghadiya.rog"   = "रोग";
+
+// Onboarding
+"onboarding.title"        = "शुभ चौघडिया";
+"onboarding.tagline"      = "योग्य वेळ लगेच पहा.\nलॉक स्क्रीन वर चौघडिया विजेट्स.";
+"onboarding.continue"     = "पुढे जा";
+"onboarding.location.title"   = "स्थान चालू करा";
+"onboarding.location.body"    = "सूर्योदय व सूर्यास्त आधारित अचूक चौघडिया साठीच आपलं स्थान वापरलं जाईल.";
+"onboarding.location.allow"   = "स्थान परवानगी द्या";
+"onboarding.location.skip"    = "वगळा — अहमदाबाद वापरा";
+
+// Home
+"home.now"        = "आता";
+"home.next"       = "पुढील";
+"home.full_day"   = "संपूर्ण दिवस";
+"home.time_left"  = "%dमि %02dसे शिल्लक";
+"home.denied.title"   = "स्थान बंद आहे";
+"home.denied.body"    = "अचूक चौघडिया पाहण्यासाठी शहर निवडा.";
+"home.denied.pick"    = "शहर निवडा";
+
+// Day list
+"daylist.day"   = "दिवस";
+"daylist.night" = "रात्र";
+"daylist.done"  = "झालं";
+
+// Settings
+"settings.title"           = "सेटिंग्ज";
+"settings.location"        = "स्थान";
+"settings.city"            = "शहर";
+"settings.lat"             = "अक्षांश";
+"settings.lon"             = "रेखांश";
+"settings.use_gps"         = "GPS वापरा";
+"settings.pick_city"       = "शहर निवडा";
+"settings.appearance"      = "देखावा";
+"settings.theme"           = "थीम";
+"settings.theme.system"    = "सिस्टम";
+"settings.theme.light"     = "हलकी";
+"settings.theme.dark"      = "गडद";
+"settings.language"        = "भाषा";
+"settings.about"           = "अॅप विषयी";
+"settings.version"         = "आवृत्ती";
+"settings.privacy"         = "गोपनीयता धोरण";
+
+// City picker
+"city.choose"     = "शहर निवडा";
+"city.search"     = "शहर किंवा राज्य शोधा";
+"city.cancel"     = "रद्द करा";
+
+// Language restart
+"settings.language.restart_hint" = "नवीन भाषा लागू करण्यासाठी अॅप बंद करून पुन्हा उघडा.";
+"settings.restart.title" = "रीस्टार्ट आवश्यक";
+"settings.restart.body"  = "निवडलेल्या भाषेत अॅप पाहण्यासाठी शुभ चौघडिया बंद करून पुन्हा उघडा.";
+"settings.restart.ok"    = "ठीक आहे";
+
+// Activity recommendations
+"activity.header.good"    = "शुभ मुहूर्त";
+"activity.header.neutral" = "सामान्य वेळ";
+"activity.header.bad"     = "अशुभ वेळ";
+"activity.good_for"       = "उचित";
+"activity.avoid"          = "टाळा";
+"activity.bad_note"       = "या वेळेत महत्त्वाची कामे टाळा.";
+"activity.travel"         = "प्रवास";
+"activity.business"       = "व्यवसाय";
+"activity.finance"        = "वित्त";
+"activity.marriage"       = "विवाह";
+"activity.education"      = "शिक्षण";
+"activity.medicine"       = "उपचार";
+"activity.worship"        = "पूजा";
+"activity.government"     = "शासकीय काम";
+"activity.shopping"       = "खरेदी";
+"activity.social"         = "सामाजिक";
+"activity.new_work"       = "नवीन काम";
+"activity.contracts"      = "करार";
+"activity.daily"          = "दैनिक कामे";
+
+// Share sheet
+"share.footer" = "शुभ चौघडिया अॅपद्वारे शेअर केले 🙏";
+
+// Kaal (inauspicious periods)
+"kaal.title"      = "अशुभ काळ";
+"kaal.rahu_kaal"  = "राहू काळ";
+"kaal.yamagandam" = "यमगंड";
+"kaal.gulika"     = "गुळिक";
+"kaal.active"     = "आता सक्रिय";
+
+// Panchang
+"panchang.title"             = "पंचांग";
+"panchang.tithi"             = "तिथी";
+"panchang.nakshatra"         = "नक्षत्र";
+"panchang.ends"              = "समाप्त";
+"paksha.shukla"              = "शुक्ल पक्ष";
+"paksha.krishna"             = "कृष्ण पक्ष";
+
+"tithi.pratipada"            = "प्रतिपदा";
+"tithi.dvitiya"              = "द्वितीया";
+"tithi.tritiya"              = "तृतीया";
+"tithi.chaturthi"            = "चतुर्थी";
+"tithi.panchami"             = "पंचमी";
+"tithi.shashthi"             = "षष्ठी";
+"tithi.saptami"              = "सप्तमी";
+"tithi.ashtami"              = "अष्टमी";
+"tithi.navami"               = "नवमी";
+"tithi.dashami"              = "दशमी";
+"tithi.ekadashi"             = "एकादशी";
+"tithi.dvadashi"             = "द्वादशी";
+"tithi.trayodashi"           = "त्रयोदशी";
+"tithi.chaturdashi"          = "चतुर्दशी";
+"tithi.purnima"              = "पौर्णिमा";
+"tithi.amavasya"             = "अमावस्या";
+
+"nakshatra.ashwini"           = "अश्विनी";
+"nakshatra.bharani"           = "भरणी";
+"nakshatra.krittika"          = "कृत्तिका";
+"nakshatra.rohini"            = "रोहिणी";
+"nakshatra.mrigashira"        = "मृगशिरा";
+"nakshatra.ardra"             = "आर्द्रा";
+"nakshatra.punarvasu"         = "पुनर्वसु";
+"nakshatra.pushya"            = "पुष्य";
+"nakshatra.ashlesha"          = "आश्लेषा";
+"nakshatra.magha"             = "मघा";
+"nakshatra.purva_phalguni"    = "पूर्वा फाल्गुनी";
+"nakshatra.uttara_phalguni"   = "उत्तरा फाल्गुनी";
+"nakshatra.hasta"             = "हस्त";
+"nakshatra.chitra"            = "चित्रा";
+"nakshatra.swati"             = "स्वाती";
+"nakshatra.vishakha"          = "विशाखा";
+"nakshatra.anuradha"          = "अनुराधा";
+"nakshatra.jyeshtha"          = "ज्येष्ठा";
+"nakshatra.moola"             = "मूळ";
+"nakshatra.purva_ashadha"     = "पूर्वाषाढा";
+"nakshatra.uttara_ashadha"    = "उत्तराषाढा";
+"nakshatra.shravana"          = "श्रवण";
+"nakshatra.dhanishta"         = "धनिष्ठा";
+"nakshatra.shatabhisha"       = "शतभिषा";
+"nakshatra.purva_bhadrapada"  = "पूर्वा भाद्रपदा";
+"nakshatra.uttara_bhadrapada" = "उत्तरा भाद्रपदा";
+"nakshatra.revati"            = "रेवती";
+
